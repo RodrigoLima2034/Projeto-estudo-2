@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora de Peso / IMC</title>
+<link rel="stylesheet" href="stylles.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Calculadora de IMC</h1>
+    <p class="lead">Descubra seu Índice de Massa Corporal e o peso ideal.</p>
+
+    <form id="form" class="grid">
+      <div>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Seu nome">
+      </div>
+      <div>
+        <label for="idade">Idade</label>
+        <input type="number" id="idade" placeholder="Anos">
+      </div>
+      <div>
+        <label for="peso">Peso (kg)</label>
+        <input type="number" id="peso" step="0.1" placeholder="Ex: 70.5">
+      </div>
+      <div>
+        <label for="altura">Altura (m)</label>
+        <input type="number" id="altura" step="0.01" placeholder="Ex: 1.75">
+      </div>
+
+      <div class="full row" style="justify-content: center; margin-top:10px;">
+        <button type="submit">💪 Calcular IMC</button>
+        <button type="button" id="limpar" style="background:#6b7280;">Limpar</button>
+      </div>
+    </form>
+
+    <div id="saida" class="result" hidden>
+      <div class="bmi-value" id="valorImc">0.0</div>
+      <div class="bmi-class" id="classificacao">Classificação</div>
+      <div class="muted" id="pesoIdeal">Peso ideal: --</div>
+      <div class="muted" id="deltaPeso"></div>
+
+      <div class="bar">
+        <i id="barra"></i>
+      </div>
+
+      <div class="row" style="margin-top:10px;">
+        <button class="copy-btn" id="copiar">📋 Copiar</button>
+        <button class="copy-btn" id="compartilhar">📤 Compartilhar</button>
+        <button class="copy-btn" id="baixar">⬇️ Baixar</button>
+      </div>
+    </div>
+
+    <footer>💙 Calculadora de IMC — feita com HTML, CSS e JS</footer>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
